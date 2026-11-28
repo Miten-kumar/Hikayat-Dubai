@@ -1,0 +1,10 @@
+{
+  "name": "hikayat-dubai",
+  "version": "1.0.0",
+  "private": true,
+  "homepage": "https://idyllic-crostata-20aa4a.netlify.app/?lang=en#journey-2017",
+  "scripts": {
+    "dev": "python3 -m http.server 4173 --bind 127.0.0.1 --directory src",
+    "build": "node scripts/build.mjs"
+  }
+}

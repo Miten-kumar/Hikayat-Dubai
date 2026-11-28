@@ -1,0 +1,5 @@
+dist/
+.vercel/
+node_modules/
+/project_dubai.html
+/Hikayat_Dubai.html
